@@ -72,7 +72,7 @@ Results showed exactly one subject (the participant), Not reviewed. Settings rea
 and No change for non-response. Review status reached **Active** before the participant continued.
 
 <p align="center">
-  <img src="screenshots/day-04/lab-02/06-results-one-subject.png" width="750" alt="One subject">
+  <img width="721" height="194" alt="image" src="https://github.com/user-attachments/assets/dfb112b5-b2dd-41d0-bb65-5ba5be210f1b" />
   <br><em>Figure 2.6 — Exactly one subject, Not reviewed.</em>
 </p>
 
@@ -88,17 +88,17 @@ Selected own row, reason = *SC300 lab self-review: retain the temporary Director
 remaining governed exercise*, **Approve** once. Remaining went from 1 to 0.
 
 <p align="center">
-  <img src="screenshots/day-04/lab-02/08-helpdesk-review-open.png" width="750" alt="Review opened by participant">
+  <img width="731" height="334" alt="image" src="https://github.com/user-attachments/assets/b7c407d9-5aa4-4d0e-9657-147b76e4b34e" />
   <br><em>Figure 2.8 — Participant's review: Directory Readers, reason required, Remaining 1.</em>
 </p>
 
 <p align="center">
-  <img src="screenshots/day-04/lab-02/09-reason-approve.png" width="750" alt="Reason and approve">
+  <img width="736" height="351" alt="image" src="https://github.com/user-attachments/assets/4eecb386-e944-4f03-b570-081c610f407b" />
   <br><em>Figure 2.9 — Row selected with justification before Approve.</em>
 </p>
 
 <p align="center">
-  <img src="screenshots/day-04/lab-02/10-approved-remaining-0.png" width="750" alt="Approved">
+  <img width="727" height="298" alt="image" src="https://github.com/user-attachments/assets/4089ae04-164c-46af-8416-c1667238c1a8" />
   <br><em>Figure 2.10 — Approval confirmed; Remaining 0.</em>
 </p>
 
@@ -108,7 +108,7 @@ Admin session: Results showed **Approved**, Reviewed by = participant. Audit log
 Status = Success, initiated by the participant.
 
 <p align="center">
-  <img src="screenshots/day-04/lab-02/11-admin-results-approved.png" width="750" alt="Admin results">
+  <img width="716" height="185" alt="image" src="https://github.com/user-attachments/assets/5424b692-e9bb-4f86-8096-3439e5651642" />
   <br><em>Figure 2.11 — Admin read-back: one Approved result reviewed by the participant.</em>
 </p>
 
