@@ -113,7 +113,7 @@ Status = Success, initiated by the participant.
 </p>
 
 <p align="center">
-  <img src="screenshots/day-04/lab-02/12-approve-decision-audit.png" width="750" alt="Approve decision audit">
+  <img width="377" height="377" alt="image" src="https://github.com/user-attachments/assets/dfc67228-4880-4d55-9ef5-d46d18beb306" />
   <br><em>Figure 2.12 — Approve decision audit event, Success.</em>
 </p>
 
