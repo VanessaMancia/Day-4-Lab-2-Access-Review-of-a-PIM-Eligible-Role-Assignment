@@ -77,7 +77,7 @@ and No change for non-response. Review status reached **Active** before the part
 </p>
 
 <p align="center">
-  <img src="screenshots/day-04/lab-02/07-saved-completion-settings.png" width="750" alt="Saved settings">
+  <img width="503" height="224" alt="image" src="https://github.com/user-attachments/assets/a20041c7-bfd5-4847-8457-8c75cd6e344c" />
   <br><em>Figure 2.7 — Saved completion settings read back (not re-saved).</em>
 </p>
 
