@@ -57,13 +57,13 @@ Advanced: Show recommendations = Disable, Require reason on approval = **Enable*
 Reminders = Disable.
 
 <p align="center">
-  <img src="screenshots/day-04/lab-02/04-completion-settings.png" width="750" alt="Completion settings">
-  <br><em>Figure 2.4 — Auto apply disabled; no change on non-response.</em>
+  <img width="427" height="125" alt="image" src="https://github.com/user-attachments/assets/eee9cdd3-5813-4e5f-8126-4ce815f86587" />
+  <br><em>Figure 2.4 — Auto apply disabled; no change on non-response; no completion notifications.</em>
 </p>
 
 <p align="center">
-  <img src="screenshots/day-04/lab-02/05-advanced-settings.png" width="750" alt="Advanced settings">
-  <br><em>Figure 2.5 — Reason required on approval; mail and reminders disabled.</em>
+  <img width="422" height="152" alt="image" src="https://github.com/user-attachments/assets/20e0c2da-c674-4ac5-ac2e-a8df05ceb0d6" />
+  <br><em>Figure 2.5 — Reason required on approval; recommendations, mail notifications, and reminders disabled.</em>
 </p>
 
 ### Step 4 — Verify the saved review
