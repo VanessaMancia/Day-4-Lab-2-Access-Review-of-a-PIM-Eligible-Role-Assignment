@@ -31,8 +31,8 @@ here only to demonstrate mechanics; it does **not** provide independent separati
 Name = SC300-Lab-Role-Review, Start = today, Frequency = One time, End = tomorrow.
 
 <p align="center">
-  <img src="screenshots/day-04/lab-02/01-review-basics.png" width="750" alt="Review name and schedule">
-  <br><em>Figure 2.1 — One-time review named SC300-Lab-Role-Review.</em>
+  <img width="589" height="277" alt="image" src="https://github.com/user-attachments/assets/2ebdd62d-8a88-41d5-82ec-018a1856e760" />
+  <br><em>Figure 2.1 — One-time review named SC300-Lab-Role-Review, 12/15-12/16/2026.</em>
 </p>
 
 ### Step 2 — Limit the role, assignment type, and reviewer
@@ -41,12 +41,12 @@ Users = All users and groups (limited by the role and assignment type), Inactive
 Role = Directory Readers only, Assignment type = **Eligible assignments only**, Reviewers = **Members (self)**.
 
 <p align="center">
-  <img src="screenshots/day-04/lab-02/02-directory-readers-only.png" width="750" alt="Directory Readers selected">
+  <img width="311" height="179" alt="image" src="https://github.com/user-attachments/assets/62397959-b31a-4751-96b9-3f16922a1b95" />
   <br><em>Figure 2.2 — Only Directory Readers selected.</em>
 </p>
 
 <p align="center">
-  <img src="screenshots/day-04/lab-02/03-eligible-self-review.png" width="750" alt="Eligible only, self review">
+  <img width="532" height="241" alt="image" src="https://github.com/user-attachments/assets/1ee8f466-8b6d-47fc-9dd5-71f078a35144" />
   <br><em>Figure 2.3 — Eligible assignments only; reviewers = Members (self).</em>
 </p>
 
