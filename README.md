@@ -123,7 +123,7 @@ Status = Success, initiated by the participant.
 applied; the eligibility kept its original expiry.
 
 <p align="center">
-  <img src="screenshots/day-04/lab-02/13-review-complete.png" width="750" alt="Review complete">
+  <img width="713" height="314" alt="image" src="https://github.com/user-attachments/assets/0221dc27-8ce7-4360-a747-47b1b2daa4e9" />
   <br><em>Figure 2.13 — Review Complete: Approved 1, Denied 0, Not reviewed 0.</em>
 </p>
 
